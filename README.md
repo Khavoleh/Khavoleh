@@ -1,52 +1,79 @@
-## 👋 Hi there, I'm Oleh
+# 👋 Hi, I'm Oleh
 
-**Full-Stack .NET Developer** with 3+ years of experience building secure, scalable, and maintainable web applications using **C#, ASP.NET Core, React, Next.js, and Angular**.
+**Full-Stack .NET Engineer** based in Edmonton, AB — C# / .NET on the back end, React & Angular on the front.
 
-I focus on clean architecture, performance optimization, and seamless integration across the full stack. I have experience leading cross-functional teams, implementing Scrum practices, and delivering features that significantly improved system performance and usability.
+Three years shipping features end-to-end in remote, cross-time-zone teams. I care about clean architecture, measurable performance wins, and code the next person can actually maintain.
 
-I enjoy tackling complex engineering problems, improving development processes, and building modern, thoughtful user interfaces.
+A few things I've shipped:
+
+- ⚡ Cut a call-analytics dashboard from **~30s to under 5s** by replacing Power BI with native React charting and optimizing the SQL behind it
+- 📦 Grew a patch-management catalog from **3,500 to 15,000+ supported applications** via a new catalog integration
+- 🎓 Built a student-clearance system from scratch — **600 graduates** got their diplomas without visiting a single department
+- 🚀 Set up CI/CD that took releases from **a full day to 20 minutes**
+
+**Currently:** .NET Engineer at Blackthorn Vision
+
+🇨🇦 _Open work permit valid to Dec 2029 — eligible to work for any Canadian employer, no LMIA or sponsorship required._
 
 ---
 
-## 💻 Skills
+## 🧰 Tech Stack
 
-### **Back-End**
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![ASP.NET Web API](https://img.shields.io/badge/ASP.NET_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-1589F0?style=for-the-badge&logo=dotnet&logoColor=white)
+**Back-end**
 
-### **Front-End**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=white)
-![Context API](https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_Framework_4.8_/_.NET_8_/_.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Dapper](https://img.shields.io/badge/Dapper-1589F0?style=flat-square&logo=dotnet&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-5E5E5E?style=flat-square&logo=dotnet&logoColor=white)
 
-### **Databases**
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+**Front-end**
 
-### **DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-2560E0?style=for-the-badge&logo=azurepipelines&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 
-## 🔗 Connect with me
+**Data & Infra**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+
+<sub>Also comfortable with: microservices, REST API design, LINQ, Redux / Zustand / React Query, Kendo UI, SOLID, design patterns, Scrum, Agile.</sub>
+
+---
+
+## 📌 Selected Project
+
+### [khavol.com](https://www.khavol.com/) · (Astro, Tailwind, Cloudflare Workers)
+
+My portfolio site. Static-first, deployed to the edge, **100 / 100 / 100 / 100 on Lighthouse** — a small exercise in how far you can get without shipping a framework runtime to the browser.
+
+---
+
+Most of my day-to-day work lives in private company repos, so this profile shows side projects rather than the bulk of what I build. Happy to walk through architecture decisions from my professional work in a conversation.
+
+---
+
+## 📫 Get in touch
 
 <p align="left">
   <a href="https://www.khavol.com/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=cloudflare&logoColor=F38020" />
   </a>
   <a href="https://www.linkedin.com/in/khavol/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:olehkhavar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://telegram.me/khavol">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
