@@ -72,7 +72,7 @@ My professional work lives in private company repos, and my own projects live on
   <a href="https://www.linkedin.com/in/khavol/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:olehkhavar@gmail.com">
+  <a href="mailto:oleh.khavar@khavol.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://telegram.me/khavol">
