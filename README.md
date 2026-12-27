@@ -11,9 +11,9 @@ A few things I've shipped:
 - 🎓 Built a student-clearance system from scratch — **600 graduates** got their diplomas without visiting a single department
 - 🚀 Set up CI/CD that took releases from **a full day to 20 minutes**
 
-**Currently:** .NET Engineer at Blackthorn Vision
+**Currently:** .NET Engineer at Blackthorn Vision. Authorized to work in Canada for any employer.
 
-🇨🇦 _Open work permit valid to Dec 2029 — eligible to work for any Canadian employer, no LMIA or sponsorship required._
+**Building:** a self-hosted platform on NixOS where servers, CI/CD, monitoring and even database schemas are described in code. The repository is the documentation, for me and for the AI tools I work with.
 
 ---
 
@@ -47,7 +47,7 @@ A few things I've shipped:
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 
-<sub>Also comfortable with: microservices, REST API design, LINQ, Redux / Zustand / React Query, Kendo UI, SOLID, design patterns, Scrum, Agile.</sub>
+<sub>Also comfortable with: NixOS, RabbitMQ, microservices, REST API design, CI/CD, React Query, Kendo UI.</sub>
 
 ---
 
@@ -59,7 +59,7 @@ My portfolio site. Static-first, deployed to the edge, **100 / 100 / 100 / 100 o
 
 ---
 
-Most of my day-to-day work lives in private company repos, so this profile shows side projects rather than the bulk of what I build. Happy to walk through architecture decisions from my professional work in a conversation.
+My professional work lives in private company repos, and my own projects live on a self-hosted Forgejo. I publish parts of them here as they become useful to others.
 
 ---
 
